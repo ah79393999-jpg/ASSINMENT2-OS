@@ -1,0 +1,44 @@
+Assignment 2 - Operating Systems
+
+1.  Process Creation
+
+In this example, I used the fork() system call to create a child
+process.
+
+The program checks the value of pid: - If pid == 0, the program is
+running in the child process, and it displays the child PID. - If pid >
+0, the program is running in the parent process, and it displays the
+parent PID. - If pid < 0, the process creation using fork() was
+unsuccessful.
+
+This example explains how a parent process creates a child process.
+
+2.  Linker
+
+A linker combines object files and connects the functions they use to
+produce a single executable program.
+
+For this example, I used two C files: - file1.c includes the hello()
+function. - file2.c calls the hello() function.
+
+I used GCC to compile the two files together, which created an
+executable file named output_program.
+
+After running the program, the output was:
+
+Hello from file1!
+
+3.  Loader
+
+The loader places a program into memory so that the operating system can
+run it.
+
+In this example, I made a simple C program named simple_program.c and
+compiled it with GCC.
+
+Then, I used the ldd command to show the shared libraries that the
+program needs.
+
+When I ran the program, the output was:
+
+This is a simple program!
